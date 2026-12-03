@@ -1,1 +1,1 @@
-window.__STOCK_DATA__ = {"generated_at": "2026-12-02 07:46", "mode": "live", "stocks": []};
+window.__STOCK_DATA__ = {"generated_at": "2026-12-03 12:25", "mode": "live", "stocks": []};
